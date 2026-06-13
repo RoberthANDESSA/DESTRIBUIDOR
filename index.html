@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roberth K. - Distribuidor Oficial</title>
+    
+    <!-- Fuentes de Google: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Iconos de FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#082545',   // Azul muy oscuro
+                            main: '#0d3b6e',   // Azul principal solicitado
+                            accent: '#17569b', // Azul brillante (hover/botones)
+                        },
+                        base: {
+                            white: '#FFFFFF',
+                            light: '#F5F5F5',  // Gris claro para el fondo
+                            grey: '#777777',   // Gris medio para textos
+                            dark: '#222222',   // Negro suave para títulos
+                        }
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                    animation: {
+                        'soft-bounce': 'softBounce 2s infinite',
+                        'progress': 'fillProgress 1.5s ease-out forwards',
+                    },
+                    keyframes: {
+                        softBounce: {
+                            '0%, 100%': { transform: 'translateY(-5%) scale(1)' },
+                            '50%': { transform: 'translateY(0) scale(1.05)' },
+                        },
+                        fillProgress: {
+                            '0%': { width: '0%' },
+                            '100%': { width: '85%' }, /* Avance predeterminado al 85% */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #F5F5F5;
+            font-family: 'Poppins', sans-serif;
+            color: #222222;
+        }
+        /* Ocultar barra de desplazamiento para un diseño más limpio */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F5F5F5; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0d3b6e; 
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #082545; 
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen py-8 px-4">
+
+    <!-- Contenedor Principal (Estilo móvil/Linktree) -->
+    <main class="max-w-lg mx-auto w-full flex flex-col gap-8">
+
+        <!-- Panel 1: Mi Foro / Perfil con diseño mejorado -->
+        <section class="bg-base-white rounded-2xl shadow-lg overflow-hidden relative border border-gray-100">
+            <!-- Contenedor de la foto de fondo (La de RK) -->
+            <div class="relative w-full h-[380px] md:h-[450px]" style="background-image: url('https://i.postimg.cc/43msb7XJ/Sin-titulo-2.png'); background-size: cover; background-position: top center;">
+                <!-- Degradado oscuro que sube desde abajo (solo cubre la parte inferior para que tu rostro se vea perfectamente claro) -->
+                <div class="absolute bottom-0 left-0 right-0 h-[45%] bg-gradient-to-t from-[#082545] via-[#082545]/70 to-transparent"></div> 
+                
+                <!-- Contenedor alineado horizontalmente: Logo y Textos -->
+                <div class="absolute bottom-0 left-0 w-full p-6 flex items-center justify-start gap-4 text-left z-20">
+                    <!-- Redondito con Logo Andessa y efecto de ondas (Ripple) -->
+                    <div class="relative flex-shrink-0">
+                        <!-- Ondas de animación expansivas -->
+                        <div class="absolute -inset-2 bg-brand-accent/40 rounded-full animate-ping opacity-75"></div>
+                        <div class="absolute -inset-1 bg-brand-accent/20 rounded-full animate-pulse opacity-50"></div>
+                        
+                        <!-- Imagen de Logo -->
+                        <div class="w-16 h-16 md:w-20 md:h-20 bg-white rounded-full p-1 shadow-lg border-2 border-brand-accent relative z-10">
+                            <img src="https://i.postimg.cc/2SxVXZp4/images-(11).jpg" alt="Logo Andessa" class="w-full h-full object-contain rounded-full">
+                            <!-- Badge de verificación -->
+                            <div class="absolute bottom-0 right-0 bg-brand-main text-white rounded-full w-5 h-5 flex items-center justify-center border border-white text-[10px] shadow-sm">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Nombre y Ubicación -->
+                    <div class="text-white drop-shadow-lg">
+                        <h2 class="text-2xl md:text-3xl font-bold leading-tight">Roberth K.</h2>
+                        <p class="text-gray-200 font-semibold text-xs md:text-sm mt-0.5 uppercase tracking-wider flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-brand-accent"></i> Distribuidor en La Paz, Bolivia
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Llamado a la acción (Fuera del panel) -->
+        <section class="text-center px-4">
+            <p class="text-base-grey mb-4 font-medium text-sm md:text-base">
+                ¿Tienes dudas? Comunicarse o cotizar con el distribuidor
+            </p>
+            
+            <a href="https://wa.me/59175954334?text=Hola%20Roberth,%20quiero%20saber%20d%C3%B3nde%20hace%20las%20entregas%20en%20La%20Paz" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center justify-center gap-3 bg-brand-main hover:bg-brand-accent text-white font-semibold py-4 px-8 rounded-full shadow-[0_8px_20px_rgba(13,59,110,0.4)] transition-all duration-300 animate-soft-bounce group">
+                <i class="fa-brands fa-whatsapp text-2xl group-hover:scale-110 transition-transform"></i>
+                <span class="flex flex-col text-left leading-tight">
+                    <span class="text-lg">Contáctame por WhatsApp</span>
+                    <span class="text-xs font-light opacity-90">(¡Tócame para chatear!)</span>
+                </span>
+            </a>
+        </section>
+
+        <!-- Panel 2: Producto de Promoción -->
+        <section class="bg-base-white rounded-3xl shadow-lg p-6 lg:p-8 border border-gray-100">
+            <div class="inline-block bg-red-100 text-red-600 font-bold text-xs px-3 py-1 rounded-full mb-3 uppercase tracking-wider">
+                <i class="fa-solid fa-fire mr-1"></i> Promoción del Mes
+            </div>
+            <h3 class="text-2xl md:text-3xl font-bold text-base-dark mb-1 leading-tight">
+                BerryProt
+            </h3>
+            <p class="text-brand-main font-medium italic mb-5 text-sm md:text-base">"¡Tu energía, tu salud, tu proteína!"</p>
+            
+            <!-- Imagen del producto y Precio -->
+            <div class="relative rounded-2xl overflow-hidden shadow-sm mb-6 bg-gray-50 border border-gray-100">
+                <img src="https://i.postimg.cc/pTHcV4cM/A596F-(1).jpg" alt="Producto BerryProt" class="w-full h-auto object-cover hover:scale-105 transition-transform duration-500">
+                <!-- Etiqueta de precio -->
+                <div class="absolute top-4 right-4 bg-brand-dark text-white font-bold py-2 px-4 rounded-xl shadow-lg border-2 border-white transform rotate-3 flex flex-col items-center">
+                    <span class="text-[10px] uppercase tracking-wider mb-[-2px] opacity-90">Precio Promo</span>
+                    <span class="text-xl">550 Bs</span>
+                </div>
+            </div>
+
+            <!-- Beneficios -->
+            <div class="mb-8">
+                <h4 class="font-semibold text-brand-dark mb-4 text-lg border-b border-gray-100 pb-2">
+                    Beneficios y Detalles:
+                </h4>
+                <ul class="space-y-3 text-base-grey text-sm md:text-base">
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-brand-main mt-1 text-lg"></i>
+                        <span><strong>Antienvejecimiento:</strong> Retrasa el envejecimiento celular de forma natural.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-brand-main mt-1 text-lg"></i>
+                        <span><strong>Desarrollo Físico:</strong> Ideal para tonificar y reparar la masa muscular.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-brand-main mt-1 text-lg"></i>
+                        <span><strong>Versatilidad:</strong> Delicioso en bebida fría o caliente (Estado en polvo).</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-brand-main mt-1 text-lg"></i>
+                        <span><strong>Presentación:</strong> Frasco de 500g que asegura tu rendimiento constante.</span>
+                    </li>
+                    <li class="flex items-start gap-3 bg-brand-main/10 p-3 rounded-lg border border-brand-main/20">
+                        <i class="fa-solid fa-gift text-brand-accent mt-0.5 text-lg"></i>
+                        <span class="text-brand-dark font-semibold">Bono: ¡Incluye entrega a domicilio y manual de tratamiento recomendado!</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Conteo Regresivo -->
+            <div class="bg-base-light rounded-2xl p-5 mb-8 text-center border border-gray-200">
+                <p class="text-sm text-base-grey font-medium mb-3">La promoción finaliza en:</p>
+                <div class="flex justify-center gap-2 md:gap-4">
+                    <div class="bg-white rounded-lg shadow-sm w-16 h-16 md:w-20 md:h-20 flex flex-col items-center justify-center border border-brand-main/20">
+                        <span id="days" class="text-2xl md:text-3xl font-bold text-brand-dark">00</span>
+                        <span class="text-[10px] md:text-xs text-base-grey uppercase">Días</span>
+                    </div>
+                    <div class="text-2xl md:text-3xl font-bold text-brand-main/50 flex items-center">:</div>
+                    <div class="bg-white rounded-lg shadow-sm w-16 h-16 md:w-20 md:h-20 flex flex-col items-center justify-center border border-brand-main/20">
+                        <span id="hours" class="text-2xl md:text-3xl font-bold text-brand-dark">00</span>
+                        <span class="text-[10px] md:text-xs text-base-grey uppercase">Horas</span>
+                    </div>
+                    <div class="text-2xl md:text-3xl font-bold text-brand-main/50 flex items-center">:</div>
+                    <div class="bg-white rounded-lg shadow-sm w-16 h-16 md:w-20 md:h-20 flex flex-col items-center justify-center border border-brand-main/20">
+                        <span id="minutes" class="text-2xl md:text-3xl font-bold text-brand-dark">00</span>
+                        <span class="text-[10px] md:text-xs text-base-grey uppercase">Minutos</span>
+                    </div>
+                    <div class="text-2xl md:text-3xl font-bold text-brand-main/50 flex items-center">:</div>
+                    <div class="bg-white rounded-lg shadow-sm w-16 h-16 md:w-20 md:h-20 flex flex-col items-center justify-center border border-brand-main/20">
+                        <span id="seconds" class="text-2xl md:text-3xl font-bold text-brand-dark">00</span>
+                        <span class="text-[10px] md:text-xs text-base-grey uppercase">Segundos</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Línea de avance de pedidos -->
+            <div class="mb-8">
+                <div class="flex justify-between items-end mb-2">
+                    <span class="text-sm font-semibold text-base-dark">Avance de pedidos en El Alto</span>
+                    <span class="text-xs font-bold text-brand-main">85% Completado</span>
+                </div>
+                <div class="w-full bg-gray-200 rounded-full h-3 md:h-4 overflow-hidden">
+                    <div class="bg-gradient-to-r from-brand-main to-brand-dark h-full rounded-full animate-progress" style="width: 0%;"></div>
+                </div>
+                <p class="text-xs text-base-grey mt-2 text-right">¡Últimas unidades disponibles!</p>
+            </div>
+
+            <!-- Botón de WhatsApp dentro del panel -->
+            <a href="https://wa.me/59175954334?text=Me%20gustaria%20adquirir%20la%20promocion%20de%20550%20BS%20de%20BerryProt.%20Para%20qu%C3%A9%20d%C3%ADa%20la%20entrega%3F" target="_blank" rel="noopener noreferrer" 
+               class="w-full flex items-center justify-center gap-2 bg-brand-dark hover:bg-brand-main text-white font-semibold py-3 px-6 rounded-xl shadow-md transition-colors duration-300">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                Solicitar Promoción Ahora
+            </a>
+        </section>
+
+        <!-- Panel de Ubicación -->
+        <section class="bg-base-white rounded-3xl shadow-md p-6 border border-gray-100 overflow-hidden">
+            <h3 class="text-lg md:text-xl font-bold text-base-dark mb-4 flex items-center gap-2">
+                <i class="fa-solid fa-map-location-dot text-brand-main"></i>
+                Ubicación de Entregas en El Alto
+            </h3>
+            <div class="w-full rounded-xl overflow-hidden shadow-sm border border-gray-200" style="height: 250px;">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d956.3537060174443!2d-68.16188473461304!3d-16.505142429289407!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sbo!4v1781371052484!5m2!1ses-419!2sbo" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <!-- Panel 3: Catálogo Oficial -->
+        <section class="bg-base-white rounded-3xl shadow-md p-8 border border-gray-100 text-center flex flex-col items-center">
+            <div class="w-16 h-16 bg-brand-main/10 rounded-full flex items-center justify-center mb-4 text-brand-main text-2xl">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+            <h3 class="text-xl font-bold text-base-dark mb-2">
+                Quiero conocer más productos
+            </h3>
+            <p class="text-base-grey text-sm mb-6">
+                Descubre toda nuestra línea de productos orientados a tu bienestar y salud integral.
+            </p>
+            
+            <a href="https://www.andessapf.com/tienda/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 border-2 border-brand-main text-brand-dark hover:bg-brand-main hover:text-white font-bold py-3 px-8 rounded-full transition-colors duration-300 w-full md:w-auto justify-center uppercase text-sm tracking-wide">
+                <i class="fa-solid fa-file-pdf"></i>
+                Catálogo Oficial
+            </a>
+        </section>
+        
+        <!-- Pie de página simple -->
+        <footer class="text-center pb-8 pt-4">
+            <p class="text-xs text-base-grey">© <span id="currentYear"></span> Roberth K. Distribuidor Autorizado.</p>
+        </footer>
+
+    </main>
+
+    <script>
+        // Actualizar el año en el footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Lógica del Conteo Regresivo (Hasta el final del mes actual)
+        function updateCountdown() {
+            const now = new Date();
+            // Calcular el último día del mes actual a las 23:59:59
+            const endOfMonth = new Date(now.getFullYear(), now.getMonth() + 1, 0, 23, 59, 59);
+            
+            const diff = endOfMonth - now;
+
+            if (diff > 0) {
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                const minutes = Math.floor((diff / 1000 / 60) % 60);
+                const seconds = Math.floor((diff / 1000) % 60);
+
+                // Actualizar HTML con formato de dos dígitos
+                document.getElementById('days').innerText = days.toString().padStart(2, '0');
+                document.getElementById('hours').innerText = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').innerText = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').innerText = seconds.toString().padStart(2, '0');
+            } else {
+                // Si el mes terminó (caso raro por la actualización automática, pero como seguridad)
+                document.getElementById('days').innerText = "00";
+                document.getElementById('hours').innerText = "00";
+                document.getElementById('minutes').innerText = "00";
+                document.getElementById('seconds').innerText = "00";
+            }
+        }
+
+        // Actualizar cada segundo
+        setInterval(updateCountdown, 1000);
+        // Llamada inicial para no esperar 1 segundo
+        updateCountdown();
+    </script>
+</body>
+</html>
